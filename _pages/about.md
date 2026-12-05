@@ -28,6 +28,7 @@ I am actively looking for motivated **Ph.D. students,  postdoctoral researcher, 
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 Mr. Bingwen Yan was selected as a finalist in the IEEE MAPE 2026 Best Student Paper Competition.
 - *2026.10*: &nbsp;🎉🎉 Dr. Yanming Zhang won the ISAPE Young Scientist Award. 
 - *2026.10*: &nbsp;🎉🎉 Dr. Yanming Zhang serves as an Associate Editor for IEEE Antennas and Wireless Propagation Letters. 
 - *2026.09*: &nbsp;🎉🎉 Mr. Xinyu Geng joined the group, welcome aboard.
