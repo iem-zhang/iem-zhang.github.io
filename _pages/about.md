@@ -106,6 +106,7 @@ Guest Editor: Journal of Information and Intelligence
 Journal Reviewer: IEEE Transactions on Antennas and Propagation, IEEE Transactions on Microwave Theory and Techniques, etc.
 
 # 💬 Invited Talks
+- *2026.12*, The 28th Annual Conference on Reliability Physics
 - *2026.10*, URSI-CHINA Young Scientist Forum
 
 # 💻 Mentoring
