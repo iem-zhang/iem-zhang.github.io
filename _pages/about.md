@@ -28,7 +28,7 @@ I am actively looking for motivated **Ph.D. students,  postdoctoral researcher, 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Mr.Yulong Wei, Mr.Yuntao Lu, and Mr.Menghang Liu won the Second Prize in the 8th Global Campus Artificial Intelligence Algorithm Elite Competition (EDA Innovation Track)
+- *2026.12*: &nbsp;🎉🎉 Mr.Yulong Wei, Mr.Yuntao Lu, and Mr.Menghang Liu won the Second Prize in the 8th Global Campus Artificial Intelligence Algorithm Elite Competition (EDA Track)
 - *2026.11*: &nbsp;🎉🎉 Mr. Bingwen Yan was selected as a finalist in the IEEE MAPE 2026 Best Student Paper Competition.
 - *2026.10*: &nbsp;🎉🎉 Dr. Yanming Zhang won the ISAPE Young Scientist Award. 
 - *2026.10*: &nbsp;🎉🎉 Dr. Yanming Zhang serves as an Associate Editor for IEEE Antennas and Wireless Propagation Letters. 
